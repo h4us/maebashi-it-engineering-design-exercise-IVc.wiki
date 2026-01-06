@@ -47,6 +47,12 @@ takanobu.inafact<span>@gmail.com</span>
 - 担当：阿部、稲福
 - 実施教室：4号館411教室、他
 
+このリポジトリのコンテンツ及び、関連する講義内容への質問などは
+
+takanobu.inafact<span>@gmail.com</span>
+
+まで
+
 ### [最終課題について](20241217)
 
 ### スケジュール
