@@ -30,7 +30,7 @@ takanobu.inafact<span>@gmail.com</span>
   |  12   | 12/22 |                                                                               |
   |  13   |  1/5  |                                                                               |
   |  14   | 1/12  |                                                                               |
-  |  15   | 1/26  |                                                                               |
+  |  15   | 1/26  | 最終課題講評                                                                  |
 
 ### Appendix
 
