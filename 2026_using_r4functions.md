@@ -24,7 +24,7 @@ https://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/
 ## WiFi 経由で Arduino をコントロールしてみる（UNO R4 WiFi のみ）
 
 1. [サンプルスケッチ](https://github.com/h4us/maebashi-it-engineering-design-exercise-IVc/blob/main/20261013/2026_sample_wifi-ap-server/2026_sample_wifi-ap-server.ino)を開く
-2. スケッチの 24 - 27 行目にある ```SECRET_SSID``` の内容を人と被らないユニークなもの（自分の学籍番号を使ったIDにする、など）に変更する。必要なら ```SECRET_PASS``` も変更する
+2. スケッチの 26 - 29 行目にある ```SECRET_SSID``` の内容を人と被らないユニークなもの（自分の学籍番号を使ったIDにする、など）に変更する。必要なら ```SECRET_PASS``` も変更する
     ```c
     // 例
     #define SECRET_SSID 2111001_inafuku
