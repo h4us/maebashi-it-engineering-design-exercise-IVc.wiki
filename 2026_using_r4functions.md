@@ -24,7 +24,7 @@ https://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/
 ## WiFi 経由で Arduino をコントロールしてみる（UNO R4 WiFi のみ）
 
 1. [サンプルスケッチ](https://github.com/h4us/maebashi-it-engineering-design-exercise-IVc/blob/main/20261013/2026_sample_wifi-ap-server/2026_sample_wifi-ap-server.ino)を開く
-2. スケッチの 26 - 29 行目にある ```SECRET_SSID``` の内容を人と被らないユニークなもの（自分の学籍番号を使ったIDにする、など）に変更する。必要なら ```SECRET_PASS``` も変更する
+2. スケッチの 26 - 29 行目にある `SECRET_SSID` の内容を人と被らないユニークなもの（自分の学籍番号を使ったIDにする、など）に変更する。必要なら `SECRET_PASS` も変更する
     ```c
     // 例
     #define SECRET_SSID 2111001_inafuku
@@ -38,7 +38,7 @@ https://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/
     IP Address: 192.48.56.2
     To see this page in action, open a browser to http://192.48.56.2
     ```
-5. 自分のスマートフォンのネットワーク設定で、先ほど指定した ```SECRET_SSID``` を探し、同様に指定したパスワード（ ```SECRET_PASS``` ）を使ってアクセスポイントに接続する。
+5. 自分のスマートフォンのネットワーク設定で、先ほど指定した `SECRET_SSID` を探し、同様に指定したパスワード（ `SECRET_PASS` ）を使ってアクセスポイントに接続する。
 6. 先ほどシリアルモニタで確認したIPアドレスをウェブブラウザから開く 
 
 本家のチュートリアル
@@ -52,8 +52,8 @@ https://docs.arduino.cc/tutorials/uno-r4-wifi/wifi-examples/
 2. [サンプルスケッチ](https://github.com/h4us/maebashi-it-engineering-design-exercise-IVc/blob/main/20261013/2026_sample_captouch/2026_sample_captouch.ino)を開いてボードにアップロード
 3. 2番ピン（D2）にジャンパーを接続し、導体になるものとジャンパーピンを組み合わせてタッチ部分をつくる
 4. 導体を変えてみたり、使用するピンを複数にして閾値を別々に指定したりしてみる
-   - サンプルコードでは3番ピン（D3）も併せて使えるようにコメントアウトしてあります。
-   - 静電容量タッチセンサーとして使用可能なピン一覧はチュートリアル内に記載があります。
+   - サンプルコードでは3番ピン（D3）も併せて使えるようにコメントアウトしてあります
+   - 静電容量タッチセンサーとして使用可能なピン一覧はチュートリアル内に記載があります
 
 本家のチュートリアル
 
