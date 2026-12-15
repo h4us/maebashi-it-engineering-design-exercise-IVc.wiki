@@ -34,7 +34,7 @@ takanobu.inafact<span>@gmail.com</span>
 
 ### Appendix
 
-- [インタラクティブなインスタレーションやプロダクトで音を扱う <1>]()
+- [インタラクティブなインスタレーションやプロダクトで音を扱う <1>](2026_using_sound_systems)
 
 
 ---
