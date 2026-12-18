@@ -122,15 +122,16 @@ DAW と呼ばれるソフトウェアは名前の通りだと、PC上でデジ�
 
 **サンプル： Arduino UNO R4 WiFi とセンサーを入力に使ったサンプラー・plugdata版**</summary>
 
+- `comport` External をインストール・セットアップしておく必要があります。
 - オーディオファイルは適当なものを各自用意してください。
+  - サンプルフォルダの中にデモとして電話の呼び出し音 `ringtone.wav` を同梱。デフォルト値としてあります。 
 
-サンプルファイル（TBA）
+[サンプルファイル](https://github.com/h4us/maebashi-it-engineering-design-exercise-IVc/releases/download/2026-samples/20261215_pd-sampler.zip)
 </details>
 
 #### TouchDesigner
 
 [インストールや追加セットアップなど](講義内で扱うソフトウェア.md#touchdesigner)
-
 
 <details>
 <summary>
@@ -138,8 +139,9 @@ DAW と呼ばれるソフトウェアは名前の通りだと、PC上でデジ�
 **サンプル： Arduino UNO R4 WiFi とセンサーを入力に使ったサンプラー・TouchDesigner版**</summary>
 
 - オーディオファイルは適当なものを各自用意してください。
+  - `Audio File In CHOP` に TouchDesigner に同梱されたサンプル音源を設定してあります。
 
-サンプルファイル（TBA）
+[サンプルファイル](https://raw.githubusercontent.com/h4us/maebashi-it-engineering-design-exercise-IVc/refs/heads/main/20261215/td-sampler/main.toe)
 </details>
 
 ---
