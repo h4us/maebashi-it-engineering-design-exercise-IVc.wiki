@@ -5,6 +5,7 @@
 * [スケジュール](Home#スケジュール)
 
 * [インタラクティブなインスタレーションやプロダクトで音を扱う <1>](2026_using_sound_systems)
+* [インタラクティブなインスタレーションやプロダクトで音を扱う <2>](2026_react_and_analyze_sound)
 
 <details>
 <summary><strong>2025年度 (後期 / 火曜4・5限)</strong></summary>
