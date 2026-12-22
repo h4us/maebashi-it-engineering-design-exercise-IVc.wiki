@@ -28,9 +28,9 @@ Arduino のような外付けのマイコンボードと組み合わせて使用
 <details>
 <summary>
 
-**サンプル：**</summary>
+**サンプル：p5.js + WebAudio APIを使ったwebアプリケーション**</summary>
 
-サンプルファイル
+[サンプルファイル](https://github.com/h4us/maebashi-it-engineering-design-exercise-IVc/releases/download/2026-samples/20261222_p5js.zip)
 </details>
 
 

@@ -1,0 +1,211 @@
+<mxfile host="drawio">
+  <diagram id="sound-system-config" name="機材の構成例">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1220" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="機材の構成例（音を出力するための機材接続）" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="10" width="600" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Pattern A: PC -->
+        <mxCell id="laneA" value="構成例 A：PC（+ オーディオインターフェース）" style="swimlane;startSize=30;html=1;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;arcSize=3;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="1010" height="430" as="geometry"/>
+        </mxCell>
+        <mxCell id="pc" value="&lt;b&gt;PC&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;ノートPC / デスクトップPC&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=14;" vertex="1" parent="laneA">
+          <mxGeometry x="30" y="60" width="170" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="aif" value="&lt;b&gt;オーディオインターフェース&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;2chより多い出力が必要な場合&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;dashed=1;fontSize=13;" vertex="1" parent="laneA">
+          <mxGeometry x="300" y="200" width="200" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="ampA" value="&lt;b&gt;アンプ&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" vertex="1" parent="laneA">
+          <mxGeometry x="600" y="60" width="150" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="spA" value="&lt;b&gt;スピーカー（パッシブ）&lt;br&gt;/ ヘッドフォン&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="laneA">
+          <mxGeometry x="830" y="60" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="pwA" value="&lt;b&gt;パワードモニタースピーカー&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;アンプ内蔵・アンプ不要&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="laneA">
+          <mxGeometry x="800" y="320" width="190" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="eA1" value="3.5mm ステレオミニ → RCA×2 等&lt;br&gt;（アンバランス・2ch）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="laneA" source="pc" target="ampA">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eA2" value="USB 等" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.3;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="laneA" source="pc" target="aif">
+          <mxGeometry x="0.35" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eA3" value="TRSフォン / XLR&lt;br&gt;（バランス）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;entryX=0.5;entryY=1;" edge="1" parent="laneA" source="aif" target="ampA">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eA4" value="スピーカー&lt;br&gt;ケーブル" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="laneA" source="ampA" target="spA">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eA5" value="TRSフォン / XLR ケーブル（バランス接続）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=1;entryX=0;entryY=0.3;" edge="1" parent="laneA" source="aif" target="pwA">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eA6" value="直接接続：3.5mm ステレオミニ → TSフォン×2 / RCA×2 変換ケーブル（アンバランス）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.7;exitY=1;entryX=0;entryY=0.75;" edge="1" parent="laneA" source="pc" target="pwA">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="noteA" value="※ デスクトップPCでは、デジタルオーディオ出力&lt;br&gt;で多ch出力できる場合もあり" style="text;html=1;fontSize=11;fontColor=#555555;align=left;verticalAlign=middle;" vertex="1" parent="laneA">
+          <mxGeometry x="700" y="190" width="300" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Pattern B: Arduino -->
+        <mxCell id="laneB" value="構成例 B：Arduino 等のマイコンボード（+ DAC）" style="swimlane;startSize=30;html=1;fontSize=14;fillColor=#f8cecc;strokeColor=#b85450;rounded=1;arcSize=3;" vertex="1" parent="1">
+          <mxGeometry x="40" y="520" width="1010" height="430" as="geometry"/>
+        </mxCell>
+        <mxCell id="ard" value="&lt;b&gt;Arduino UNO R4&lt;br&gt;/ R4 WiFi&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=14;" vertex="1" parent="laneB">
+          <mxGeometry x="30" y="60" width="170" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="dac" value="&lt;b&gt;外付け DAC&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;SPI 接続のもの&lt;br&gt;（UNO R4 では I2S 不可）&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;dashed=1;fontSize=13;" vertex="1" parent="laneB">
+          <mxGeometry x="300" y="190" width="200" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="ampB" value="&lt;b&gt;アンプ&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" vertex="1" parent="laneB">
+          <mxGeometry x="600" y="60" width="150" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="spB" value="&lt;b&gt;スピーカー（パッシブ）&lt;br&gt;/ ヘッドフォン&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="laneB">
+          <mxGeometry x="830" y="60" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="pwB" value="&lt;b&gt;パワードモニタースピーカー&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;アンプ内蔵・アンプ不要&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="laneB">
+          <mxGeometry x="800" y="320" width="190" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="eB1" value="A0ピン（内蔵DAC）/ デジタルピン（PWM）&lt;br&gt;→ ジャンパー線 → 3.5mm ミニ 等（アンバランス）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="laneB" source="ard" target="ampB">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eB2" value="SPI" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;labelBackgroundColor=#ffffff;fontSize=11;labelPosition=center;spacingLeft=4;spacingRight=4;exitX=0.3;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="laneB" source="ard" target="dac">
+          <mxGeometry x="0.35" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eB3" value="3.5mm ミニ 等&lt;br&gt;（アンバランス）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;entryX=0.5;entryY=1;" edge="1" parent="laneB" source="dac" target="ampB">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eB4" value="スピーカー&lt;br&gt;ケーブル" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="laneB" source="ampB" target="spB">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eB5" value="3.5mm ミニ → TSフォン / RCA 変換ケーブル（アンバランス）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=1;entryX=0;entryY=0.3;" edge="1" parent="laneB" source="dac" target="pwB">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eB6" value="直接接続：A0 / PWM ピン → DCカット・レベル調整 → TSフォン / RCA 等（アンバランス）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.7;exitY=1;entryX=0;entryY=0.75;" edge="1" parent="laneB" source="ard" target="pwB">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Notes on cables and connections -->
+        <mxCell id="cableNote" value="&lt;b style=&quot;font-size:13px&quot;&gt;ケーブル・接続方法の補足&lt;/b&gt;&lt;br&gt;&lt;br&gt;・&lt;b&gt;アンバランス接続&lt;/b&gt;：RCA（ピン）/ TSフォン / 3.5mm ステレオミニ（1本で L/R の2ch）。安価で手軽だがノイズの影響を受けやすく、短い距離の配線向き。&lt;br&gt;・&lt;b&gt;バランス接続&lt;/b&gt;：XLR / TRSフォン（1本で1ch）。ホット・コールド・グラウンドの3線で送り、配線中に乗ったノイズを打ち消せるため、長い距離の配線や会場での使用向き。オーディオインターフェースやパワードモニタースピーカーの多くが対応。&lt;br&gt;・TSフォンと TRSフォンは見た目が似ているので注意（TRS は先端に絶縁リングが2本）。片側がアンバランスの機器なら、全体もアンバランス接続として扱う。&lt;br&gt;・パワードモニタースピーカーの入力端子（XLR / TRS フォン / XLR・フォン兼用のコンボジャック / RCA / 3.5mm ミニ）は機種によって異なるため、出力側の端子に合わせてケーブルや変換アダプタを選ぶ。&lt;br&gt;・Arduino のピン出力は DC 成分（オフセット）を含み、レベルも機器の入力に合っていないため、直接つなぐ場合はコンデンサによる DCカットや抵抗によるレベル調整を挟み、スピーカー側の音量を絞った状態から確認する。" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;align=left;verticalAlign=top;spacing=12;arcSize=3;" vertex="1" parent="1">
+          <mxGeometry x="40" y="980" width="1010" height="190" as="geometry"/>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legLine1" value="" style="endArrow=block;endFill=1;strokeWidth=2;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="1200" as="sourcePoint"/>
+            <mxPoint x="110" y="1200" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legText1" value="基本の接続" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="120" y="1185" width="100" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legLine2" value="" style="endArrow=block;endFill=1;strokeWidth=2;dashed=1;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="1200" as="sourcePoint"/>
+            <mxPoint x="300" y="1200" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legText2" value="必要に応じて追加する機材・接続（多ch出力 / 外付けDAC）" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="310" y="1185" width="420" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sound-input-config" name="Page-2">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="機材の構成例（音を入力・解析するための機材接続）" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="10" width="640" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Pattern A: PC -->
+        <mxCell id="laneA" value="構成例 A：PC（+ オーディオインターフェース）" style="swimlane;startSize=30;html=1;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="1010" height="300" as="geometry"/>
+        </mxCell>
+        <mxCell id="micA" value="&lt;b&gt;マイクロフォン&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;外部マイク&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" vertex="1" parent="laneA">
+          <mxGeometry x="30" y="60" width="150" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="micMulti" value="&lt;b&gt;マイクロフォン&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;複数本（多ch）&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;dashed=1;fontSize=14;" vertex="1" parent="laneA">
+          <mxGeometry x="30" y="190" width="150" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="aif" value="&lt;b&gt;オーディオインターフェース&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;2chより多い入力が必要な場合&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;dashed=1;fontSize=13;" vertex="1" parent="laneA">
+          <mxGeometry x="320" y="190" width="200" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="pc" value="&lt;b&gt;PC&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;ノートPC：内蔵マイク（1〜2ch）&lt;br&gt;でも入力可&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=14;" vertex="1" parent="laneA">
+          <mxGeometry x="600" y="60" width="180" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="ardA" value="&lt;b&gt;Arduino 等&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;解析結果で&lt;br&gt;サーボモーター等を制御&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=14;" vertex="1" parent="laneA">
+          <mxGeometry x="850" y="60" width="140" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="eA1" value="音声ケーブル（3.5mm ミニジャック）&lt;br&gt;4極ヘッドセット端子 / 入力専用端子" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="laneA" source="micA" target="pc">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eA2" value="マイク&lt;br&gt;ケーブル" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="laneA" source="micMulti" target="aif">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eA3" value="USB 等（多ch）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;entryX=0.5;entryY=1;" edge="1" parent="laneA" source="aif" target="pc">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eA4" value="USB&lt;br&gt;（シリアル）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="laneA" source="pc" target="ardA">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="noteA" value="※ デスクトップPCでは、内蔵マイクが&lt;br&gt;省かれていることが多い" style="text;html=1;fontSize=11;fontColor=#555555;align=left;verticalAlign=middle;" vertex="1" parent="laneA">
+          <mxGeometry x="730" y="195" width="260" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Pattern B: Arduino -->
+        <mxCell id="laneB" value="構成例 B：Arduino 等のマイコンボード" style="swimlane;startSize=30;html=1;fontSize=14;fillColor=#f8cecc;strokeColor=#b85450;rounded=1;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="40" y="390" width="1010" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="micB" value="&lt;b&gt;マイクロフォン&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;小型・低コストのマイク&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" vertex="1" parent="laneB">
+          <mxGeometry x="30" y="60" width="150" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="ampB" value="&lt;b&gt;マイクアンプ モジュール&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;DCバイアス（基準電圧の1/2）付き&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="laneB">
+          <mxGeometry x="300" y="60" width="220" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="ardB" value="&lt;b&gt;Arduino UNO R4&lt;br&gt;/ R4 WiFi&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=14;" vertex="1" parent="laneB">
+          <mxGeometry x="640" y="60" width="170" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="eB1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;" edge="1" parent="laneB" source="micB" target="ampB">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eB2" value="アナログ入力ピン&lt;br&gt;（analogRead()）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="laneB" source="ampB" target="ardB">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="noteB" value="※ マイク・モジュールとマイコンボードの電圧仕様の相性、&lt;br&gt;analogRead() の解像度やサンプリングレートに注意" style="text;html=1;fontSize=11;fontColor=#555555;align=left;verticalAlign=middle;" vertex="1" parent="laneB">
+          <mxGeometry x="300" y="145" width="520" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legLine1" value="" style="endArrow=block;endFill=1;strokeWidth=2;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="620" as="sourcePoint"/>
+            <mxPoint x="110" y="620" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legText1" value="基本の接続" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="120" y="605" width="100" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legLine2" value="" style="endArrow=block;endFill=1;strokeWidth=2;dashed=1;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="620" as="sourcePoint"/>
+            <mxPoint x="300" y="620" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legText2" value="必要に応じて追加する機材・接続（多ch入力）" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="310" y="605" width="420" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
