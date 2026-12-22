@@ -36,6 +36,7 @@ takanobu.inafact<span>@gmail.com</span>
 
 - [インタラクティブなインスタレーションやプロダクトで音を扱う <1>](2026_using_sound_systems)
 - [インタラクティブなインスタレーションやプロダクトで音を扱う <2>](2026_react_and_analyze_sound)
+- [一般的なPC以外の機材構成で作品を制作する・展示する](2026_using_non_standard_pc_systems)
 
 
 ---
